@@ -1,0 +1,5 @@
+scenario,model,features,cv_macro_f1,cv_fold_sd,cv_accuracy,parameters,seconds
+Without G1/G2,DT,30,0.49388374540629343,0.05259157263989385,0.5124346527259147,"{""model__class_weight"": ""balanced"", ""model__max_depth"": null, ""model__min_samples_leaf"": 10}",8.30702515300004
+Without G1/G2,SVM,30,0.5063908822516057,0.04282569266266748,0.5221433905899925,"{""model__C"": 10, ""model__class_weight"": ""balanced"", ""model__gamma"": 0.01}",7.770949332999976
+With G1/G2,DT,32,0.8622496816143667,0.029975149135444676,0.8940067214339059,"{""model__class_weight"": null, ""model__max_depth"": 8, ""model__min_samples_leaf"": 10}",5.853189831000009
+With G1/G2,SVM,32,0.8136508412145943,0.02687746349181702,0.8516803584764749,"{""model__C"": 10, ""model__class_weight"": null, ""model__gamma"": 0.01}",8.339953819000016

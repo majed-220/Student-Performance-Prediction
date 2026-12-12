@@ -1,0 +1,5 @@
+scenario,model,correct,one_band_error,two_band_error
+Without G1/G2,DT,60,65,5
+Without G1/G2,SVM,71,56,3
+With G1/G2,DT,115,15,0
+With G1/G2,SVM,112,18,0

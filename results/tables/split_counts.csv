@@ -1,0 +1,4 @@
+class,train,test
+Low,80,20
+Medium,334,84
+High,105,26

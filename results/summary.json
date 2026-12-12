@@ -1,0 +1,184 @@
+{
+  "dataset": {
+    "records": 649,
+    "columns": 33,
+    "missing": 0,
+    "duplicates": 0,
+    "sha256": "a7594a11d7771c0efe1a740824e0e833da9c4cad07c39a9766a874575563fb3f",
+    "source": "https://doi.org/10.24432/C5TG7T"
+  },
+  "seed": 42,
+  "train_n": 519,
+  "test_n": 130,
+  "cv_folds": 5,
+  "bootstrap_repetitions": 1000,
+  "thresholds": {
+    "Low": "0\u20139",
+    "Medium": "10\u201314",
+    "High": "15\u201320"
+  },
+  "test_metrics": [
+    {
+      "scenario": "Without G1/G2",
+      "model": "DT",
+      "accuracy": 0.46153846153846156,
+      "macro_precision": 0.44163793031119164,
+      "macro_recall": 0.5170940170940171,
+      "macro_f1": 0.44475578683847683
+    },
+    {
+      "scenario": "Without G1/G2",
+      "model": "SVM",
+      "accuracy": 0.5461538461538461,
+      "macro_precision": 0.5276767676767676,
+      "macro_recall": 0.6227106227106227,
+      "macro_f1": 0.5345060412224591
+    },
+    {
+      "scenario": "With G1/G2",
+      "model": "DT",
+      "accuracy": 0.8846153846153846,
+      "macro_precision": 0.8675640250050414,
+      "macro_recall": 0.8415750915750916,
+      "macro_f1": 0.8538371569950517
+    },
+    {
+      "scenario": "With G1/G2",
+      "model": "SVM",
+      "accuracy": 0.8615384615384616,
+      "macro_precision": 0.8518518518518517,
+      "macro_recall": 0.8158119658119659,
+      "macro_f1": 0.8324847001223991
+    }
+  ],
+  "selected_models": [
+    {
+      "scenario": "Without G1/G2",
+      "model": "DT",
+      "features": 30,
+      "cv_macro_f1": 0.49388374540629343,
+      "cv_fold_sd": 0.05259157263989385,
+      "cv_accuracy": 0.5124346527259147,
+      "parameters": "{\"model__class_weight\": \"balanced\", \"model__max_depth\": null, \"model__min_samples_leaf\": 10}",
+      "seconds": 8.30702515300004
+    },
+    {
+      "scenario": "Without G1/G2",
+      "model": "SVM",
+      "features": 30,
+      "cv_macro_f1": 0.5063908822516057,
+      "cv_fold_sd": 0.04282569266266748,
+      "cv_accuracy": 0.5221433905899925,
+      "parameters": "{\"model__C\": 10, \"model__class_weight\": \"balanced\", \"model__gamma\": 0.01}",
+      "seconds": 7.770949332999976
+    },
+    {
+      "scenario": "With G1/G2",
+      "model": "DT",
+      "features": 32,
+      "cv_macro_f1": 0.8622496816143667,
+      "cv_fold_sd": 0.029975149135444676,
+      "cv_accuracy": 0.8940067214339059,
+      "parameters": "{\"model__class_weight\": null, \"model__max_depth\": 8, \"model__min_samples_leaf\": 10}",
+      "seconds": 5.853189831000009
+    },
+    {
+      "scenario": "With G1/G2",
+      "model": "SVM",
+      "features": 32,
+      "cv_macro_f1": 0.8136508412145943,
+      "cv_fold_sd": 0.02687746349181702,
+      "cv_accuracy": 0.8516803584764749,
+      "parameters": "{\"model__C\": 10, \"model__class_weight\": null, \"model__gamma\": 0.01}",
+      "seconds": 8.339953819000016
+    }
+  ],
+  "intervals": [
+    {
+      "comparison": "Without G1/G2 | DT",
+      "metric": "accuracy",
+      "estimate": 0.46153846153846156,
+      "lower_95": 0.37673076923076926,
+      "upper_95": 0.5461538461538461
+    },
+    {
+      "comparison": "Without G1/G2 | DT",
+      "metric": "macro_f1",
+      "estimate": 0.44475578683847683,
+      "lower_95": 0.3599212471077927,
+      "upper_95": 0.5277246147427974
+    },
+    {
+      "comparison": "Without G1/G2 | SVM",
+      "metric": "accuracy",
+      "estimate": 0.5461538461538461,
+      "lower_95": 0.46923076923076923,
+      "upper_95": 0.6232692307692306
+    },
+    {
+      "comparison": "Without G1/G2 | SVM",
+      "metric": "macro_f1",
+      "estimate": 0.5345060412224591,
+      "lower_95": 0.4529594308536319,
+      "upper_95": 0.6147743741027323
+    },
+    {
+      "comparison": "With G1/G2 | DT",
+      "metric": "accuracy",
+      "estimate": 0.8846153846153846,
+      "lower_95": 0.8307692307692308,
+      "upper_95": 0.9384615384615385
+    },
+    {
+      "comparison": "With G1/G2 | DT",
+      "metric": "macro_f1",
+      "estimate": 0.8538371569950517,
+      "lower_95": 0.7812182635409118,
+      "upper_95": 0.9213076324745759
+    },
+    {
+      "comparison": "With G1/G2 | SVM",
+      "metric": "accuracy",
+      "estimate": 0.8615384615384616,
+      "lower_95": 0.8,
+      "upper_95": 0.9153846153846154
+    },
+    {
+      "comparison": "With G1/G2 | SVM",
+      "metric": "macro_f1",
+      "estimate": 0.8324847001223991,
+      "lower_95": 0.749576274284827,
+      "upper_95": 0.8993348167427115
+    },
+    {
+      "comparison": "SVM \u2212 DT (Without G1/G2)",
+      "metric": "macro_f1",
+      "estimate": 0.08975025438398232,
+      "lower_95": -0.01473787845643974,
+      "upper_95": 0.18888747655002883
+    },
+    {
+      "comparison": "SVM \u2212 DT (With G1/G2)",
+      "metric": "macro_f1",
+      "estimate": -0.021352456872652636,
+      "lower_95": -0.096384262994232,
+      "upper_95": 0.04242360028892575
+    },
+    {
+      "comparison": "With \u2212 without G1/G2 (DT)",
+      "metric": "macro_f1",
+      "estimate": 0.40908137015657486,
+      "lower_95": 0.3098280605073202,
+      "upper_95": 0.5113975364100994
+    },
+    {
+      "comparison": "With \u2212 without G1/G2 (SVM)",
+      "metric": "macro_f1",
+      "estimate": 0.2979786588999399,
+      "lower_95": 0.20504636827127604,
+      "upper_95": 0.39529702160609687
+    }
+  ],
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39"
+}
